@@ -11,12 +11,13 @@ Source codes are available at https://github.com/neurobioinfo/segpy.
 
 
 1- introduction
+We implemented and released a new pipepline SegPy that run the segregation analysis that is continously updated to support state-of-art  segregation analysis. The SegPy module is developed on top of [Hail, hail==0.2.81](https://hail.is/), and [spark-3.1.2-bin-hadoop3.2](https://spark.apache.org/downloads.html). Hail module is an open-source, scalable framework for exploring and analyzing genomic data which is a module in Python on the top of Apache Spark.
 
 2- Methods
 
 3- Usage 
+????
 
-SegPy is deve
 
 4 conclusion 
 
